@@ -1,5 +1,4 @@
-<!-- Animated header -->
-<div align="center">
+ <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Muhammad%20Shahzaib&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 
   <h2>Junior DevOps Engineer | Cloud Computing | AWS</h2>
@@ -16,12 +15,14 @@ Hi! I'm **Muhammad Shahzaib**, from Pakistan. I'm focused on developing my skill
 - ☁️ Practicing cloud services with Amazon Web Services (AWS).
 - 🐳 Building and running containerized applications with Docker.
 - 🐧 Working with Linux, Ubuntu and Kali Linux.
-- 🚀 Practicing application deployment using AWS EC2, ECS and ECR.
+- 🚀 Practicing deployments using AWS EC2, ECS and ECR.
 - 🗄️ Working with PostgreSQL, MySQL and Amazon RDS.
 - ⚙️ Exploring cloud infrastructure, monitoring and automation.
 - 💻 Background in frontend and backend web development.
 
 **Career Goal:** Junior DevOps Engineer | Cloud Engineer
+
+---
 
 ## 🛠️ Technical Skills
 
@@ -77,81 +78,74 @@ Hi! I'm **Muhammad Shahzaib**, from Pakistan. I'm focused on developing my skill
 
 ### 01. The Swagger — AWS & Docker Deployment Practice
 
-**Description:** A project management application with a React frontend, NestJS backend and PostgreSQL database.
+A project management application with React frontend, NestJS backend and PostgreSQL database.
 
-**My DevOps Work:**
-- Worked on Dockerfiles and Docker Compose.
-- Built and worked with container images.
-- Practiced Amazon ECR and ECS.
-- Configured Amazon RDS PostgreSQL.
-- Worked with IAM roles and Secrets Manager.
-- Configured CloudWatch logging.
+**What I Practiced**
+- Dockerfiles and Docker Compose.
+- Building container images.
+- Amazon ECR and ECS deployment practice.
+- Amazon RDS PostgreSQL.
+- IAM roles and Secrets Manager.
+- CloudWatch logging.
 
 **Technologies:** Docker • AWS • ECS • ECR • RDS • PostgreSQL • React • NestJS • Prisma
 
 **Status:** In Progress / Deployment Practice
 
-**Project Images**
-
-<!-- Add actual screenshots to assets/project-images/ using these filenames -->
 <p align="center">
-  <img src="assets/project-images/the-swagger-1.png" width="48%" alt="The Swagger application screenshot" />
-  <img src="assets/project-images/the-swagger-2.png" width="48%" alt="The Swagger AWS deployment screenshot" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/the-swagger-1.png" width="48%" alt="The Swagger application screenshot" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/the-swagger-2.png" width="48%" alt="The Swagger deployment screenshot" />
 </p>
 
 ---
 
 ### 02. BIIT Application — AWS Deployment Practice
 
-**Description:** A web application for which I practiced Docker-based deployment workflows on AWS.
+A web application for which I practiced Docker-based deployment workflows on AWS.
 
-**My DevOps Work:**
-- Built Docker images.
-- Used Amazon ECR.
-- Practiced deployment using ECS.
-- Managed source code using Git and GitHub.
+**What I Practiced**
+- Building Docker images.
+- Using Amazon ECR.
+- Practicing deployment with ECS.
+- Managing source code with Git and GitHub.
 
 **Technologies:** Docker • AWS ECS • ECR • Git • GitHub
 
 **Status:** Hands-on Deployment Practice
 
-**Project Images**
-
 <p align="center">
-  <img src="assets/project-images/biit-1.png" width="48%" alt="BIIT application screenshot" />
-  <img src="assets/project-images/biit-2.png" width="48%" alt="BIIT AWS deployment screenshot" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/biit-1.png" width="48%" alt="BIIT application screenshot" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/biit-2.png" width="48%" alt="BIIT deployment screenshot" />
 </p>
 
 ---
 
 ### 03. Magento + React — Docker Environment
 
-**Description:** A local multi-container development environment with Magento and a React frontend.
+A local multi-container development environment with Magento and a React frontend.
 
-**My DevOps Work:**
-- Created Docker Compose services.
-- Configured MySQL and OpenSearch containers.
-- Worked with PHP and Nginx.
-- Practiced Docker networking and persistent volumes.
+**What I Practiced**
+- Docker Compose services.
+- MySQL and OpenSearch containers.
+- PHP and Nginx configuration.
+- Docker networking and persistent volumes.
 
 **Technologies:** Docker • Docker Compose • Magento • PHP • MySQL • OpenSearch • Nginx • React
 
 **Status:** Learning Project
 
-**Project Images**
-
 <p align="center">
-  <img src="assets/project-images/magento-1.png" width="48%" alt="Magento and React application screenshot" />
-  <img src="assets/project-images/magento-2.png" width="48%" alt="Magento Docker containers screenshot" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/magento-1.png" width="48%" alt="Magento and React application" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/magento-2.png" width="48%" alt="Magento Docker environment" />
 </p>
 
 ---
 
 ### 04. Smart Hostel Management System — Final Year Project
 
-**Description:** A Smart Hostel Management System developed to digitize hostel applications, student records and hostel allocation workflows.
+A web application designed to digitize hostel applications, student records and hostel allocation workflows.
 
-**Key Features:**
+**Key Features**
 - Online student applications.
 - Hostel allocation management.
 - Administrative management.
@@ -162,42 +156,37 @@ Hi! I'm **Muhammad Shahzaib**, from Pakistan. I'm focused on developing my skill
 
 **Status:** Final Year Project
 
-**Project Images**
-
 <p align="center">
-  <img src="assets/project-images/shms-1.png" width="48%" alt="Smart Hostel Management System interface" />
-  <img src="assets/project-images/shms-2.png" width="48%" alt="Smart Hostel Management System admin interface" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/shms-1.png" width="48%" alt="Smart Hostel Management System interface" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/shms-2.png" width="48%" alt="Smart Hostel Management System admin interface" />
 </p>
 
 ---
 
 ### 05. Personal Portfolio Website
 
-**Description:** A personal portfolio website built to present my background, skills and development work.
+A personal portfolio website to showcase my background, skills and development work.
 
 **Technologies:** HTML • CSS • JavaScript
 
 **Status:** Personal Web Project
 
-**Project Images**
-
 <p align="center">
-  <img src="assets/project-images/portfolio-1.png" width="48%" alt="Personal portfolio homepage" />
-  <img src="assets/project-images/portfolio-2.png" width="48%" alt="Personal portfolio project section" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/portfolio-1.png" width="48%" alt="Personal portfolio homepage" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/portfolio-2.png" width="48%" alt="Personal portfolio project section" />
 </p>
 
 ---
 
 ### 06. House Price Prediction — Machine Learning
 
-**Description:** A machine learning application that estimates house prices using house size (Marla) and number of bedrooms.
+A machine learning application that estimates house prices using property size (Marla) and number of bedrooms.
 
-**What I Practiced:**
+**What I Practiced**
 - Python programming.
-- Linear Regression model.
-- Scikit-learn for machine learning.
+- Linear Regression with Scikit-learn.
 - Flask web application.
-- Saving and loading a trained model with Joblib.
+- Saving and loading models with Joblib.
 
 **Technologies:** Python • Scikit-learn • Linear Regression • Flask • Joblib • HTML • CSS
 
@@ -205,35 +194,30 @@ Hi! I'm **Muhammad Shahzaib**, from Pakistan. I'm focused on developing my skill
 
 **Status:** Learning Project
 
-**Project Images**
-
 <p align="center">
-  <img src="assets/project-images/house-price-1.png" width="48%" alt="House price prediction application interface" />
-  <img src="assets/project-images/house-price-2.png" width="48%" alt="House price prediction result" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/house-price-1.png" width="48%" alt="House price prediction application" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/house-price-2.png" width="48%" alt="House price prediction result" />
 </p>
 
 ---
 
 ### 07. AI Server Monitor — Linux Monitoring
 
-**Description:** A Linux system monitoring dashboard that displays CPU and RAM usage in real time and detects unusual system behaviour using machine learning.
+A Linux system monitoring dashboard that displays CPU and RAM usage and detects unusual system behaviour using machine learning.
 
-**What I Practiced:**
+**What I Practiced**
 - Monitoring CPU and RAM using Psutil.
-- Using an Isolation Forest model for anomaly detection.
-- Displaying system metrics with Streamlit.
+- Isolation Forest anomaly detection.
+- Displaying metrics with Streamlit.
 - Testing system performance under high load.
-- Generating alerts for high resource usage.
 
 **Technologies:** Python • Linux • Psutil • Streamlit • Scikit-learn • Isolation Forest
 
 **Status:** Hands-on Learning Project
 
-**Project Images**
-
 <p align="center">
-  <img src="assets/project-images/server-monitor-1.png" width="48%" alt="Linux server monitoring dashboard" />
-  <img src="assets/project-images/server-monitor-2.png" width="48%" alt="Server monitoring resource usage and anomaly detection" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/server-monitor-1.png" width="48%" alt="Linux server monitoring dashboard" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/server-monitor-2.png" width="48%" alt="Server monitoring metrics and anomaly detection" />
 </p>
 
 ---
@@ -251,6 +235,8 @@ flowchart LR
     H[Amazon RDS] --> E
 ```
 
+---
+
 ## 📚 Currently Learning
 
 - Kubernetes: Pods, Deployments, Services and ReplicaSets.
@@ -258,6 +244,8 @@ flowchart LR
 - Terraform and Infrastructure as Code.
 - CI/CD automation.
 - Cloud infrastructure management.
+
+---
 
 ## 📊 GitHub Statistics
 
@@ -276,16 +264,4 @@ flowchart LR
 
 <p>
   <a href="https://github.com/MuhammadShahzaib88">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:shahzaibbangash24@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
----
-
-<div align="center">
-  <h3>💡 Learning Every Day. Building Step by Step.</h3>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
-</div>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the
