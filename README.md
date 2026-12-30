@@ -1,4 +1,9 @@
 
+<div align="center">
+  <img src="assets/devops-banner.png" width="100%" alt="Muhammad Shahzaib DevOps Banner"/>
+</div>
+
+
 <!-- PROFILE HEADER -->
 <div align="center">
 
