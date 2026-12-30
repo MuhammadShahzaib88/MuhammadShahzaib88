@@ -1,9 +1,8 @@
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/devops-banner.png" width="100%" alt="Muhammad Shahzaib DevOps Banner"/>
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/Neon%20DevOps%20Cloud%20Engineer%20Banner.png" width="100%" alt="Muhammad Shahzaib DevOps Banner"/>
 </div>
 
----
 
 
 
