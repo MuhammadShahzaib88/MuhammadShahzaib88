@@ -1,7 +1,10 @@
 
 <div align="center">
-  <img src="https://github.com/MuhammadShahzaib88/MuhammadShahzaib88/raw/main/assets/devops-banner.png" width="100%" alt="Muhammad Shahzaib DevOps Banner"/>
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/devops-banner.png" width="100%" alt="Muhammad Shahzaib DevOps Banner"/>
 </div>
+
+---
+
 
 
 
