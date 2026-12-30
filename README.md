@@ -3,155 +3,271 @@
 
 <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/Neon%20DevOps%20Cloud%20Engineer%20Banner.png" width="100%" alt="DevOps Banner"/>
 
-# Hi, I'm Muhammad Shahzaib 👋
 
-### Junior DevOps Engineer | Cloud Computing Enthusiast
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Muhammad%20Shahzaib&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Learning+DevOps+and+Cloud+Computing;Docker+%7C+Kubernetes+%7C+AWS;Linux+%7C+CI%2FCD+%7C+Monitoring;Building+Real+World+Projects" alt="Typing SVG"/>
+  <h2>Junior DevOps Engineer | Cloud Computing | AWS</h2>
 
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Learning+Cloud+and+DevOps;Building+with+Docker+and+AWS;Linux+%7C+Containers+%7C+Cloud;Always+Learning+and+Building" alt="Typing SVG" />
 </div>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science Graduate.
-- ☁️ Interested in Cloud Computing and DevOps Engineering.
-- 🐧 Practicing Linux and Bash scripting.
-- 🐳 Working with Docker and Docker Compose.
-- ☸️ Learning Kubernetes and container orchestration.
-- ☁️ Practicing AWS services including EC2, ECR, ECS and IAM.
-- 📊 Exploring Prometheus, Grafana and Elasticsearch.
-- 🚀 Building practical projects and improving my skills.
+Hi! I'm **Muhammad Shahzaib**, from Pakistan. I'm focused on developing my skills in **Cloud Computing and DevOps** through practical projects and hands-on learning.
+
+- ☁️ Practicing cloud services with Amazon Web Services (AWS).
+- 🐳 Building and running containerized applications with Docker.
+- 🐧 Working with Linux, Ubuntu and Kali Linux.
+- 🚀 Practicing deployments using AWS EC2, ECS and ECR.
+- 🗄️ Working with PostgreSQL, MySQL and Amazon RDS.
+- ⚙️ Exploring cloud infrastructure, monitoring and automation.
+- 💻 Background in frontend and backend web development.
+
+**Career Goal:** Junior DevOps Engineer | Cloud Engineer
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Technical Skills
 
-**Operating Systems & Version Control**
+### ☁️ Cloud & DevOps
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,git,github" alt="Linux Ubuntu Bash Git GitHub"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,git,github" />
 </p>
 
-**Containers & Orchestration**
+| Technology | Practical Experience |
+|---|---|
+| AWS EC2 | Virtual servers and Linux administration |
+| AWS S3 | Static website hosting |
+| AWS ECR | Docker image repositories |
+| AWS ECS | Container deployment practice |
+| AWS RDS | Managed PostgreSQL database |
+| AWS IAM | Roles and permissions |
+| CloudWatch | Logs and monitoring |
+| Secrets Manager | Application secrets |
+| Docker | Images, containers and volumes |
+| Docker Compose | Multi-container applications |
+| Linux | Commands, services and troubleshooting |
+| Git & GitHub | Version control |
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=docker,kubernetes" alt="Docker Kubernetes"/>
+### 🌐 Web Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,nestjs,php" />
 </p>
 
-**Cloud & Web Servers**
+- HTML5, CSS3 and JavaScript
+- React.js
+- Node.js and NestJS
+- PHP
+- REST APIs
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=aws,nginx" alt="AWS Nginx"/>
+### 🗄️ Databases & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,prisma,python,vscode" />
 </p>
 
-**Monitoring & Observability**
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Prometheus Grafana"/>
-</p>
-
-**Programming & Databases**
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=php,js,ts,python,mysql,postgres" alt="Programming and Databases"/>
-</p>
+- MySQL
+- PostgreSQL
+- Prisma ORM
+- OpenSearch
+- Python
+- VS Code and Linux Terminal
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. AI Server Monitor
-- Built a server monitoring dashboard.
-- Explored Linux system metrics and process monitoring.
-- Worked with Python and system monitoring visualizations.
+### 01. The Swagger — AWS & Docker Deployment Practice
 
-### 2. The Swagger
-- Practiced Docker-based application deployment.
-- Worked with AWS ECS and ECR.
-- Worked with PostgreSQL and AWS infrastructure.
+A project management application with React frontend, NestJS backend and PostgreSQL database.
 
-### 3. Magento Docker Environment
-- Created a multi-container Docker environment.
-- Worked with MySQL, OpenSearch, PHP and Nginx.
-- Practiced Docker Compose and container networking.
+**What I Practiced**
+- Dockerfiles and Docker Compose.
+- Building container images.
+- Amazon ECR and ECS deployment practice.
+- Amazon RDS PostgreSQL.
+- IAM roles and Secrets Manager.
+- CloudWatch logging.
 
-### 4. Kubernetes Monitoring
-- Practiced Kubernetes deployments and services.
-- Explored Elasticsearch, Prometheus and Grafana.
-- Practiced monitoring and observability.
+**Technologies:** Docker • AWS • ECS • ECR • RDS • PostgreSQL • React • NestJS • Prisma
 
-### 5. FoodExpress Docker Compose
-- Practiced multi-container application deployment.
-- Worked with Docker Compose and service configuration.
+**Status:** In Progress / Deployment Practice
 
-### 6. Smart Hostel Management System
-- Developed a web-based hostel management system.
-- Worked on student applications and administration features.
-- Practiced PHP and MySQL.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/the-swagger-1.png" width="48%" alt="The Swagger application screenshot" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/the-swagger-2.png" width="48%" alt="The Swagger deployment screenshot" />
+</p>
+
+---
+
+### 02. BIIT Application — AWS Deployment Practice
+
+A web application for which I practiced Docker-based deployment workflows on AWS.
+
+**What I Practiced**
+- Building Docker images.
+- Using Amazon ECR.
+- Practicing deployment with ECS.
+- Managing source code with Git and GitHub.
+
+**Technologies:** Docker • AWS ECS • ECR • Git • GitHub
+
+**Status:** Hands-on Deployment Practice
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/biit-1.png" width="48%" alt="BIIT application screenshot" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/biit-2.png" width="48%" alt="BIIT deployment screenshot" />
+</p>
+
+---
+
+### 03. Magento + React — Docker Environment
+
+A local multi-container development environment with Magento and a React frontend.
+
+**What I Practiced**
+- Docker Compose services.
+- MySQL and OpenSearch containers.
+- PHP and Nginx configuration.
+- Docker networking and persistent volumes.
+
+**Technologies:** Docker • Docker Compose • Magento • PHP • MySQL • OpenSearch • Nginx • React
+
+**Status:** Learning Project
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/magento-1.png" width="48%" alt="Magento and React application" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/magento-2.png" width="48%" alt="Magento Docker environment" />
+</p>
+
+---
+
+### 04. Smart Hostel Management System — Final Year Project
+
+A web application designed to digitize hostel applications, student records and hostel allocation workflows.
+
+**Key Features**
+- Online student applications.
+- Hostel allocation management.
+- Administrative management.
+- Digital student records.
+- Application review and updates.
+
+**Technologies:** JavaScript • PHP • MySQL • HTML • CSS
+
+**Status:** Final Year Project
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/shms-1.png" width="48%" alt="Smart Hostel Management System interface" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/shms-2.png" width="48%" alt="Smart Hostel Management System admin interface" />
+</p>
+
+---
+
+### 05. Personal Portfolio Website
+
+A personal portfolio website to showcase my background, skills and development work.
+
+**Technologies:** HTML • CSS • JavaScript
+
+**Status:** Personal Web Project
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/portfolio-1.png" width="48%" alt="Personal portfolio homepage" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/portfolio-2.png" width="48%" alt="Personal portfolio project section" />
+</p>
+
+---
+
+### 06. House Price Prediction — Machine Learning
+
+A machine learning application that estimates house prices using property size (Marla) and number of bedrooms.
+
+**What I Practiced**
+- Python programming.
+- Linear Regression with Scikit-learn.
+- Flask web application.
+- Saving and loading models with Joblib.
+
+**Technologies:** Python • Scikit-learn • Linear Regression • Flask • Joblib • HTML • CSS
+
+**Note:** This educational project uses simulated data. Predictions are estimates, not actual market prices.
+
+**Status:** Learning Project
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/house-price-1.png" width="48%" alt="House price prediction application" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/house-price-2.png" width="48%" alt="House price prediction result" />
+</p>
+
+---
+
+### 07. AI Server Monitor — Linux Monitoring
+
+A Linux system monitoring dashboard that displays CPU and RAM usage and detects unusual system behaviour using machine learning.
+
+**What I Practiced**
+- Monitoring CPU and RAM using Psutil.
+- Isolation Forest anomaly detection.
+- Displaying metrics with Streamlit.
+- Testing system performance under high load.
+
+**Technologies:** Python • Linux • Psutil • Streamlit • Scikit-learn • Isolation Forest
+
+**Status:** Hands-on Learning Project
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/server-monitor-1.png" width="48%" alt="Linux server monitoring dashboard" />
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/server-monitor-2.png" width="48%" alt="Server monitoring metrics and anomaly detection" />
+</p>
+
+---
+
+## ☁️ AWS Deployment Workflow
+
+```mermaid
+flowchart LR
+    A[Developer] --> B[GitHub]
+    B --> C[Docker Build]
+    C --> D[Amazon ECR]
+    D --> E[Amazon ECS]
+    E --> F[Application]
+    E --> G[CloudWatch Logs]
+    H[Amazon RDS] --> E
+```
 
 ---
 
 ## 📚 Currently Learning
 
-- Linux Administration
-- AWS Cloud Services
-- Kubernetes and Helm
-- CI/CD Pipelines
-- Monitoring & Observability
-- Infrastructure as Code
+- Kubernetes: Pods, Deployments, Services and ReplicaSets.
+- Linux administration and troubleshooting.
+- Terraform and Infrastructure as Code.
+- CI/CD automation.
+- Cloud infrastructure management.
 
 ---
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MuhammadShahzaib88&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadShahzaib88&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+</p>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=MuhammadShahzaib88&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadShahzaib88&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=MuhammadShahzaib88&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=MuhammadShahzaib88&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies"/>
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadShahzaib88&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph"/>
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MuhammadShahzaib88&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-<div align="center">
-
-<a href="https://github.com/MuhammadShahzaib88">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 Keep Learning, Keep Building, Keep Growing!
-
-<img src="https://komarev.com/ghpvc/?username=MuhammadShahzaib88&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
-
-</div>
+<p>
+  <a href="https://github.com/MuhammadShahzaib88">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the
