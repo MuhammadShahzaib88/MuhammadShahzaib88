@@ -81,6 +81,14 @@ Hi! I'm **Muhammad Shahzaib**, from Pakistan. I'm focused on developing my skill
 
 ## 🚀 Featured Projects
 
+### ⭐ FoodExpress — AWS ECS Deployment
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/FoodExpress-Docker-Compose/main/docs/architecture.png" width="90%" alt="FoodExpress AWS architecture diagram" />
+</p>
+
+---
+
 ### 01. The Swagger — AWS & Docker Deployment Practice
 
 A project management application with React frontend, NestJS backend and PostgreSQL database.
@@ -200,86 +208,3 @@ A machine learning application that estimates house prices using property size (
 **Status:** Learning Project
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/house-price-1.png" width="48%" alt="House price prediction application" />
-  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/house-price-2.png" width="48%" alt="House price prediction result" />
-</p>
-
----
-
-### 07. AI Server Monitor — Linux Monitoring
-
-A Linux system monitoring dashboard that displays CPU and RAM usage and detects unusual system behaviour using machine learning.
-
-**What I Practiced**
-- Monitoring CPU and RAM using Psutil.
-- Isolation Forest anomaly detection.
-- Displaying metrics with Streamlit.
-- Testing system performance under high load.
-
-**Technologies:** Python • Linux • Psutil • Streamlit • Scikit-learn • Isolation Forest
-## 📊 GitHub Statistics
-
-**Status:** Hands-on Learning Project
-<div align="center">
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/server-monitor-1.png" width="48%" alt="Linux server monitoring dashboard" />
-  <img src="https://raw.githubusercontent.com/MuhammadShahzaib88/MuhammadShahzaib88/main/assets/project-images/server-monitor-2.png" width="48%" alt="Server monitoring metrics and anomaly detection" />
-</p>
-<img height="180" src="https://github-stats-extended.vercel.app/api?username=MuhammadShahzaib88&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-
----
-<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MuhammadShahzaib88&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-
-## ☁️ AWS Deployment Workflow
-<br/>
-
-```mermaid
-flowchart LR
-    A[Developer] --> B[GitHub]
-    B --> C[Docker Build]
-    C --> D[Amazon ECR]
-    D --> E[Amazon ECS]
-    E --> F[Application]
-    E --> G[CloudWatch Logs]
-    H[Amazon RDS] --> E
-```
-<img src="https://streak-stats.demolab.com?user=MuhammadShahzaib88&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
----
-<br/>
-
-## 📚 Currently Learning
-<img src="https://github-profile-trophy.vercel.app/?username=MuhammadShahzaib88&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies"/>
-
-- Kubernetes: Pods, Deployments, Services and ReplicaSets.
-- Linux administration and troubleshooting.
-- Terraform and Infrastructure as Code.
-- CI/CD automation.
-- Cloud infrastructure management.
-</div>
-
----
-
-## 📊 GitHub Statistics
-## 📈 Contribution Graph
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MuhammadShahzaib88&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadShahzaib88&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MuhammadShahzaib88&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
----
-<div align="center">
-
-## 🤝 Connect With Me
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadShahzaib88&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph"/>
-
-<p>
-  <a href="https://github.com/MuhammadShahzaib88">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the
-</div>
